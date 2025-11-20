@@ -1,0 +1,1 @@
+Use scraper: https://github.com/spatie/crawler?utm_source=chatgpt.com
